@@ -56,7 +56,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/karthikrshet/wedding-invitation.git
-cd YOUR_PROJECT_DIRECTORY
+cd wedding-invitation
 ```
 
 Install dependencies:
