@@ -55,7 +55,7 @@ Use the technologies already established in the project. For a React-based imple
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/karthikrshet/wedding-invitation.git
 cd YOUR_PROJECT_DIRECTORY
 ```
 
